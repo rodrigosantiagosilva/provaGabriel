@@ -21,6 +21,16 @@ const routes: Array<RouteRecordRaw> = [
     path:'/cadastro',
     name:'Cadastro',
     component:() => import('../views/CadastroPage.vue')
+  },
+  {
+    path:'/trocarsenha',
+    name:'TrocarSenha',
+    component:() => import('../views/TrocarSenhaPage.vue')
+  },
+  {
+    path:'/death',
+    name:'DeathPage',
+    component:() => import('../views/DeathPage.vue')
   }
 ]
 

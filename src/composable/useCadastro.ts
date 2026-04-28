@@ -55,12 +55,27 @@ export function useCadastro() {
 
   }
 
+  function trocarSenha(emailUsuario: string, novaSenha: string) {
+  const usuario = usuarios.value.find(u => u.email === emailUsuario)
+
+  if (!usuario) {
+    return false
+  }
+
+  usuario.senha = novaSenha
+
+  localStorage.setItem('usuarios', JSON.stringify(usuarios.value))
+
+  return true
+}
+
   return {
     name,
     email,
     senha,
     usuarios,
     cadastrar,
+    trocarSenha,
     login
   }
 }

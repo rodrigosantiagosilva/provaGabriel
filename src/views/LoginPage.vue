@@ -21,14 +21,16 @@
       <ion-button expand="block" @click="fazerLogin">
         Entrar
       </ion-button>
-
       <ion-button expand="block" fill="clear" @click="irCadastro">
         Criar conta
       </ion-button>
+      <ion-button expand="block" fill="clear" @click="trocarSenha">
+        É BURRO E ESQUECEU A SENHA? 
+      </ion-button>
+
       <ion-alert
         :is-open="isAlertOpen"
-        header="Parabéns"
-        :message="mensagem"
+        :header="mensagem"
         :buttons="['OK']"
         @didDismiss="isAlertOpen = false"
       />
@@ -76,5 +78,8 @@ function fazerLogin() {
 
 function irCadastro() {
   router.push('/cadastro')
+}
+function trocarSenha() {
+  router.push('/trocarsenha')
 }
 </script>
